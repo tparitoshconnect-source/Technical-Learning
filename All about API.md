@@ -57,6 +57,42 @@ For example:
 - Request: Give me today's weather.
 - Response: Temperature is 25°C.
 
+What does an API request look like technically?
+Let's say you want to know the details of a particular user.
 
+An API request might look like this:
 
+</> HTTP
+
+GET https://api.example.com/users/101
+
+Don't worry! Let's break it down.
+- GET means you want to retrieve information.
+- https://api.example.com is the server's address.
+- /users/101 tells the server which user's information you need.
+  
+The server might respond with:
+
+</JSON>
+
+{
+  "id": 101,
+  "name": "Paritosh",
+  "age": 30,
+  "city": "Delhi"
+}
+
+This format is called JSON (JavaScript Object Notation).
+
+It is a common format used by APIs to exchange information.
+
+Are all APIs used to retrieve information?
+No! APIs can perform different operations.
+
+Here are four common HTTP methods:
+Method	What it does	Example
+GET	Retrieves information	Get user details
+POST	Creates something	Register a new user
+PUT	Updates existing information	Update user details
+DELETE	Deletes information	Delete a user
 
