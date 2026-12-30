@@ -17,7 +17,7 @@ An API is a way for two different software applications to communicate with each
 
 The API acts as the communication channel between these two applications.
 
-![What is an API](<What is an API.PNG>)
+![What is an API](images/What is an API.PNG)
 
 ---
 
@@ -29,7 +29,7 @@ You search for restaurants near you.
 
 What happens behind the scenes?
 
-![Zomato API Example](<Zomato Example.PNG>)
+![Zomato API Example](images/Zomato Example.PNG)
 
 Notice something important?
 
@@ -53,7 +53,7 @@ Now, imagine the waiter is an API.
 
 An API is like a waiter who carries requests from one place to another and brings back the response.
 
-![API explained for beginners](<Explain API to a 10 class kid.PNG>)
+![API explained for beginners](images/Explain API to a 10 class kid.PNG)
 
 ---
 
