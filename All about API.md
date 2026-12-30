@@ -40,7 +40,22 @@ An API is like a waiter who carries requests from one place to another and bring
 
 ![API explained for beginners](<Explain API to a 10 class kid.PNG>)
  
+What are the important terms you should know?
 
+Let's learn five basic terms.
+
+Term                                                                    	Meaning
+API	                                                            The communication interface
+Client	                                                         The application requesting information
+Server	                                                         The system providing information
+Request	                                                        The question or instruction sent
+Response	                                                       The information returned
+
+For example:
+- Client: Your mobile app.
+- Server: Weather company's system.
+- Request: Give me today's weather.
+- Response: Temperature is 25°C.
 
 
 
